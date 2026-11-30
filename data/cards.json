@@ -7182,29 +7182,6 @@
    }
   },
   {
-   "id": "MHC-0887",
-   "sport": "Baseball",
-   "player": "Mason Miller",
-   "team": "Athletics",
-   "year": "2026",
-   "set": "Topps",
-   "variation": "91 Auto",
-   "cardNo": "91A-MAS",
-   "printRun": null,
-   "serial": null,
-   "ssp": false,
-   "rc": false,
-   "grade": null,
-   "cert": null,
-   "tags": [],
-   "top100": null,
-   "acquired": "2026-05-31",
-   "photos": {
-    "front": "img/cards/MHC-0887/front.jpg",
-    "frontThumb": "img/cards/MHC-0887/front-thumb.jpg"
-   }
-  },
-  {
    "id": "MHC-0888",
    "sport": "Baseball",
    "player": "Ketel Marte",
@@ -7529,29 +7506,6 @@
    "photos": {
     "front": "img/cards/MHC-0911/front.jpg",
     "frontThumb": "img/cards/MHC-0911/front-thumb.jpg"
-   }
-  },
-  {
-   "id": "MHC-0912",
-   "sport": "Baseball",
-   "player": "Bryan Reynolds",
-   "team": "Pittsburgh Pirates",
-   "year": "2026",
-   "set": "Topps",
-   "variation": "91 Auto Black",
-   "cardNo": "",
-   "printRun": 10,
-   "serial": null,
-   "ssp": false,
-   "rc": false,
-   "grade": null,
-   "cert": null,
-   "tags": [],
-   "top100": null,
-   "acquired": "2026-06-14",
-   "photos": {
-    "front": "img/cards/MHC-0912/front.jpg",
-    "frontThumb": "img/cards/MHC-0912/front-thumb.jpg"
    }
   },
   {
@@ -8616,29 +8570,6 @@
    "photos": {
     "front": "img/cards/MHC-0971/front.jpg",
     "frontThumb": "img/cards/MHC-0971/front-thumb.jpg"
-   }
-  },
-  {
-   "id": "MHC-0972",
-   "sport": "Baseball",
-   "player": "Larry Walker",
-   "team": "Colorado Rockies",
-   "year": "1997",
-   "set": "Topps Finest",
-   "variation": "Silver Embossed Refractor",
-   "cardNo": "106",
-   "printRun": null,
-   "serial": null,
-   "ssp": false,
-   "rc": false,
-   "grade": null,
-   "cert": null,
-   "tags": [],
-   "top100": null,
-   "acquired": "2026-07-08",
-   "photos": {
-    "front": "img/cards/MHC-0972/front.jpg",
-    "frontThumb": "img/cards/MHC-0972/front-thumb.jpg"
    }
   },
   {
