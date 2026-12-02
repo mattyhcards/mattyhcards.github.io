@@ -50,7 +50,7 @@
    },
    "cert": "96793684",
    "tags": [],
-   "top100": null,
+   "top100": 86,
    "acquired": "2004-02-12",
    "photos": {
     "front": "img/cards/MHC-0002/front.jpg",
@@ -381,7 +381,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 17,
+   "top100": 9,
    "acquired": "2024-05-09",
    "photos": {
     "front": "img/cards/MHC-0108/front.jpg",
@@ -675,7 +675,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 87,
+   "top100": 69,
    "acquired": "2024-07-30",
    "photos": {
     "front": "img/cards/MHC-0212/front.jpg",
@@ -733,7 +733,7 @@
    },
    "cert": "96791081",
    "tags": [],
-   "top100": 15,
+   "top100": 26,
    "acquired": "2024-08-22",
    "photos": {
     "front": "img/cards/MHC-0223/front.jpg",
@@ -986,7 +986,7 @@
    },
    "cert": "92024149",
    "tags": [],
-   "top100": 37,
+   "top100": 53,
    "acquired": "2024-09-12",
    "photos": {
     "front": "img/cards/MHC-0241/front.jpg",
@@ -1162,7 +1162,7 @@
    "tags": [
     "The Bullpen"
    ],
-   "top100": 19,
+   "top100": 24,
    "acquired": "2024-10-16",
    "photos": {
     "front": "img/cards/MHC-0275/front.jpg",
@@ -1255,7 +1255,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 88,
+   "top100": null,
    "acquired": "2024-10-22",
    "photos": {
     "front": "img/cards/MHC-0288/front.jpg",
@@ -1396,7 +1396,7 @@
    },
    "cert": "72802332",
    "tags": [],
-   "top100": 23,
+   "top100": 34,
    "acquired": "2024-11-22",
    "photos": {
     "front": "img/cards/MHC-0325/front.jpg",
@@ -1425,7 +1425,7 @@
    },
    "cert": "101687064",
    "tags": [],
-   "top100": 24,
+   "top100": 28,
    "acquired": "2024-11-24",
    "photos": {
     "front": "img/cards/MHC-0326/front.jpg",
@@ -1570,7 +1570,7 @@
    },
    "cert": "105417802",
    "tags": [],
-   "top100": 16,
+   "top100": 30,
    "acquired": "2024-12-03",
    "photos": {
     "front": "img/cards/MHC-0334/front.jpg",
@@ -1717,7 +1717,7 @@
    },
    "cert": "105417782",
    "tags": [],
-   "top100": null,
+   "top100": 92,
    "acquired": "2024-12-15",
    "photos": {
     "front": "img/cards/MHC-0359/front.jpg",
@@ -1773,7 +1773,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": null,
+   "top100": 99,
    "acquired": "2024-12-16",
    "photos": {
     "front": "img/cards/MHC-0364/front.jpg",
@@ -1860,7 +1860,7 @@
    },
    "cert": "49812103",
    "tags": [],
-   "top100": 32,
+   "top100": 33,
    "acquired": "2025-01-01",
    "photos": {
     "front": "img/cards/MHC-0388/front.jpg",
@@ -1974,7 +1974,7 @@
    },
    "cert": "99496962",
    "tags": [],
-   "top100": 77,
+   "top100": 82,
    "acquired": "2025-01-12",
    "photos": {
     "front": "img/cards/MHC-0406/front.jpg",
@@ -1999,7 +1999,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 65,
+   "top100": 87,
    "acquired": "2025-01-14",
    "photos": {
     "front": "img/cards/MHC-0407/front.jpg",
@@ -2028,7 +2028,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": null,
+   "top100": 100,
    "acquired": "2025-01-16",
    "photos": {
     "front": "img/cards/MHC-0410/front.jpg",
@@ -2260,7 +2260,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 80,
+   "top100": null,
    "acquired": "2025-02-01",
    "photos": {
     "front": "img/cards/MHC-0429/front.jpg",
@@ -2457,7 +2457,7 @@
    },
    "cert": "95223710",
    "tags": [],
-   "top100": 98,
+   "top100": 97,
    "acquired": "2025-02-12",
    "photos": {
     "front": "img/cards/MHC-0453/front.jpg",
@@ -2803,7 +2803,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 41,
+   "top100": 42,
    "acquired": "2025-03-10",
    "photos": {
     "front": "img/cards/MHC-0487/front.jpg",
@@ -2834,7 +2834,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 34,
+   "top100": 27,
    "acquired": "2025-03-10",
    "photos": {
     "front": "img/cards/MHC-0488/front.jpg",
@@ -3066,7 +3066,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 42,
+   "top100": 43,
    "acquired": "2025-04-15",
    "photos": {
     "front": "img/cards/MHC-0520/front.jpg",
@@ -3124,7 +3124,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 72,
+   "top100": 77,
    "acquired": "2025-05-03",
    "photos": {
     "front": "img/cards/MHC-0537/front.jpg",
@@ -3356,7 +3356,7 @@
    },
    "cert": "134348288",
    "tags": [],
-   "top100": 70,
+   "top100": 91,
    "acquired": "2025-05-20",
    "photos": {
     "front": "img/cards/MHC-0563/front.jpg",
@@ -3385,7 +3385,7 @@
    },
    "cert": "134844182",
    "tags": [],
-   "top100": 71,
+   "top100": 75,
    "acquired": "2025-05-21",
    "photos": {
     "front": "img/cards/MHC-0564/front.jpg",
@@ -3439,7 +3439,7 @@
    },
    "cert": "88781826",
    "tags": [],
-   "top100": 52,
+   "top100": 66,
    "acquired": "2025-06-02",
    "photos": {
     "front": "img/cards/MHC-0575/front.jpg",
@@ -3559,7 +3559,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 20,
+   "top100": 41,
    "acquired": "2025-06-10",
    "photos": {
     "front": "img/cards/MHC-0584/front.jpg",
@@ -3675,7 +3675,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": null,
+   "top100": 83,
    "acquired": "2025-07-15",
    "photos": {
     "front": "img/cards/MHC-0598/front.jpg",
@@ -3760,7 +3760,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 21,
+   "top100": 17,
    "acquired": "2025-08-02",
    "photos": {
     "front": "img/cards/MHC-0610/front.jpg",
@@ -3845,7 +3845,7 @@
    },
    "cert": "134348287",
    "tags": [],
-   "top100": 13,
+   "top100": 14,
    "acquired": "2025-08-17",
    "photos": {
     "front": "img/cards/MHC-0621/front.jpg",
@@ -3876,7 +3876,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 78,
+   "top100": 84,
    "acquired": "2025-08-24",
    "photos": {
     "front": "img/cards/MHC-0628/front.jpg",
@@ -3990,7 +3990,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 36,
+   "top100": 52,
    "acquired": "2025-09-03",
    "photos": {
     "front": "img/cards/MHC-0636/front.jpg",
@@ -4021,7 +4021,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 45,
+   "top100": 46,
    "acquired": "2025-09-07",
    "photos": {
     "front": "img/cards/MHC-0638/front.jpg",
@@ -4299,7 +4299,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 61,
+   "top100": 48,
    "acquired": "2025-09-28",
    "photos": {
     "front": "img/cards/MHC-0659/front.jpg",
@@ -4465,7 +4465,7 @@
    "tags": [
     "The Bullpen"
    ],
-   "top100": 49,
+   "top100": 37,
    "acquired": "2025-11-01",
    "photos": {
     "front": "img/cards/MHC-0682/front.jpg",
@@ -4664,7 +4664,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 63,
+   "top100": 49,
    "acquired": "2025-11-27",
    "photos": {
     "front": "img/cards/MHC-0704/front.jpg",
@@ -4722,7 +4722,7 @@
    },
    "cert": "139520327",
    "tags": [],
-   "top100": 56,
+   "top100": 31,
    "acquired": "2025-12-03",
    "photos": {
     "front": "img/cards/MHC-0710/front.jpg",
@@ -4778,7 +4778,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 99,
+   "top100": 80,
    "acquired": "2025-12-10",
    "photos": {
     "front": "img/cards/MHC-0712/front.jpg",
@@ -4907,7 +4907,7 @@
    },
    "cert": "150116045",
    "tags": [],
-   "top100": 7,
+   "top100": 6,
    "acquired": "2026-01-02",
    "photos": {
     "front": "img/cards/MHC-0724/front.jpg",
@@ -4932,7 +4932,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 28,
+   "top100": 29,
    "acquired": "2026-01-02",
    "photos": {
     "front": "img/cards/MHC-0725/front.jpg",
@@ -5111,7 +5111,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 91,
+   "top100": 90,
    "acquired": "2026-01-22",
    "photos": {
     "front": "img/cards/MHC-0747/front.jpg",
@@ -5140,7 +5140,7 @@
    "tags": [
     "Lindor SSP Run"
    ],
-   "top100": null,
+   "top100": 95,
    "acquired": "2026-01-23",
    "photos": {
     "front": "img/cards/MHC-0748/front.jpg",
@@ -5169,7 +5169,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 64,
+   "top100": 56,
    "acquired": "2026-01-24",
    "photos": {
     "front": "img/cards/MHC-0749/front.jpg",
@@ -5461,7 +5461,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 9,
+   "top100": 13,
    "acquired": "2026-02-13",
    "photos": {
     "front": "img/cards/MHC-0764/front.jpg",
@@ -5698,7 +5698,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": null,
+   "top100": 96,
    "acquired": "2026-03-08",
    "photos": {
     "front": "img/cards/MHC-0781/front.jpg",
@@ -6720,7 +6720,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 97,
+   "top100": null,
    "acquired": "2026-05-12",
    "photos": {
     "front": "img/cards/MHC-0855/front.jpg",
@@ -6749,7 +6749,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 69,
+   "top100": 73,
    "acquired": "2026-05-13",
    "photos": {
     "front": "img/cards/MHC-0856/front.jpg",
@@ -6957,7 +6957,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 75,
+   "top100": 81,
    "acquired": "2026-05-19",
    "photos": {
     "front": "img/cards/MHC-0869/front.jpg",
@@ -7303,7 +7303,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 43,
+   "top100": 44,
    "acquired": "2026-06-07",
    "photos": {
     "front": "img/cards/MHC-0898/front.jpg",
@@ -7424,7 +7424,7 @@
    },
    "cert": "156215993",
    "tags": [],
-   "top100": 30,
+   "top100": 32,
    "acquired": "2026-06-10",
    "photos": {
     "front": "img/cards/MHC-0906/front.jpg",
@@ -7476,7 +7476,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 27,
+   "top100": 40,
    "acquired": "2026-06-11",
    "photos": {
     "front": "img/cards/MHC-0908/front.jpg",
@@ -7678,7 +7678,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 66,
+   "top100": 68,
    "acquired": "2026-06-19",
    "photos": {
     "front": "img/cards/MHC-0919/front.jpg",
@@ -7874,7 +7874,7 @@
    },
    "cert": "160101381",
    "tags": [],
-   "top100": 29,
+   "top100": 18,
    "acquired": "2026-06-23",
    "photos": {
     "front": "img/cards/MHC-0929/front.jpg",
@@ -8024,7 +8024,7 @@
    "tags": [
     "Lindor SSP Run"
    ],
-   "top100": 90,
+   "top100": null,
    "acquired": "2026-06-25",
    "photos": {
     "front": "img/cards/MHC-0936/front.jpg",
@@ -8055,7 +8055,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 84,
+   "top100": 63,
    "acquired": "2026-06-26",
    "photos": {
     "front": "img/cards/MHC-0938/front.jpg",
@@ -8357,7 +8357,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 68,
+   "top100": 71,
    "acquired": "2026-07-02",
    "photos": {
     "front": "img/cards/MHC-0959/front.jpg",
@@ -8494,7 +8494,7 @@
    },
    "cert": "168390701",
    "tags": [],
-   "top100": 5,
+   "top100": 4,
    "acquired": "2026-07-05",
    "photos": {
     "front": "img/cards/MHC-0964/front.jpg",
@@ -8692,7 +8692,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 67,
+   "top100": 70,
    "acquired": "2026-07-11",
    "photos": {
     "front": "img/cards/MHC-0980/front.jpg",
@@ -8796,7 +8796,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 44,
+   "top100": 45,
    "acquired": "2026-07-14",
    "photos": {
     "front": "img/cards/MHC-0987/front.jpg",
@@ -8879,7 +8879,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 40,
+   "top100": 38,
    "acquired": "2026-07-16",
    "photos": {
     "front": "img/cards/MHC-0994/front.jpg",
@@ -9129,7 +9129,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 18,
+   "top100": 11,
    "acquired": "2026-07-22",
    "photos": {
     "front": "img/cards/MHC-1008/front.jpg",
@@ -9629,7 +9629,7 @@
    },
    "cert": "174458902",
    "tags": [],
-   "top100": 35,
+   "top100": 51,
    "acquired": "2026-08-07",
    "photos": {
     "front": "img/cards/MHC-1045/front.jpg",
@@ -9729,7 +9729,7 @@
    },
    "cert": "164317823",
    "tags": [],
-   "top100": 95,
+   "top100": 94,
    "acquired": "2026-08-09",
    "photos": {
     "front": "img/cards/MHC-1050/front.jpg",
@@ -9879,7 +9879,7 @@
    },
    "cert": "176264900",
    "tags": [],
-   "top100": 48,
+   "top100": 47,
    "acquired": "2026-08-13",
    "photos": {
     "front": "img/cards/MHC-1060/front.jpg",
@@ -9954,7 +9954,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 54,
+   "top100": 64,
    "acquired": "2026-08-15",
    "photos": {
     "front": "img/cards/MHC-1065/front.jpg",
@@ -9979,7 +9979,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 38,
+   "top100": 36,
    "acquired": "2026-08-16",
    "photos": {
     "front": "img/cards/MHC-1066/front.jpg",
@@ -10202,7 +10202,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 79,
+   "top100": 85,
    "acquired": "2026-08-22",
    "photos": {
     "front": "img/cards/MHC-1081/front.jpg",
@@ -10360,7 +10360,7 @@
    },
    "cert": "308098",
    "tags": [],
-   "top100": 14,
+   "top100": 16,
    "acquired": "2026-08-24",
    "photos": {
     "front": "img/cards/MHC-1091/front.jpg",
@@ -10454,7 +10454,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": null,
+   "top100": 72,
    "acquired": "2026-08-26",
    "photos": {
     "front": "img/cards/MHC-1098/front.jpg",
@@ -10594,7 +10594,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 31,
+   "top100": 12,
    "acquired": "2026-08-29",
    "photos": {
     "front": "img/cards/MHC-1107/front.jpg",
@@ -10748,7 +10748,7 @@
    },
    "cert": "159917382",
    "tags": [],
-   "top100": 12,
+   "top100": 19,
    "acquired": "2026-08-31",
    "photos": {
     "front": "img/cards/MHC-1113/front.jpg",
@@ -10846,7 +10846,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 73,
+   "top100": 78,
    "acquired": "2026-09-02",
    "photos": {
     "front": "img/cards/MHC-1117/front.jpg",
@@ -10873,7 +10873,7 @@
    },
    "cert": "129263846",
    "tags": [],
-   "top100": 6,
+   "top100": 7,
    "acquired": "2026-09-03",
    "photos": {
     "front": "img/cards/MHC-1119/front.jpg",
@@ -11331,7 +11331,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 92,
+   "top100": 74,
    "acquired": "2026-09-13",
    "photos": {
     "front": "img/cards/MHC-1139/front.jpg",
@@ -11356,7 +11356,7 @@
    "tags": [
     "Lindor SSP Run"
    ],
-   "top100": 74,
+   "top100": 79,
    "acquired": "2026-09-13",
    "photos": {
     "front": "img/cards/MHC-1140/front.jpg",
@@ -11383,7 +11383,7 @@
    },
    "cert": "152933665",
    "tags": [],
-   "top100": 26,
+   "top100": 20,
    "acquired": "2026-09-14",
    "photos": {
     "front": "img/cards/MHC-1141/front.jpg",
@@ -11435,7 +11435,7 @@
    },
    "cert": "165644395",
    "tags": [],
-   "top100": 51,
+   "top100": 54,
    "acquired": "2026-09-15",
    "photos": {
     "front": "img/cards/MHC-1144/front.jpg",
@@ -11462,7 +11462,7 @@
    },
    "cert": "165644404",
    "tags": [],
-   "top100": 86,
+   "top100": 88,
    "acquired": "2026-09-15",
    "photos": {
     "front": "img/cards/MHC-1145/front.jpg",
@@ -11514,7 +11514,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 89,
+   "top100": null,
    "acquired": "2026-09-16",
    "photos": {
     "front": "img/cards/MHC-1147/front.jpg",
@@ -11722,7 +11722,7 @@
    },
    "cert": "88863071",
    "tags": [],
-   "top100": 62,
+   "top100": 50,
    "acquired": "2026-09-20",
    "photos": {
     "front": "img/cards/MHC-1157/front.jpg",
@@ -11753,7 +11753,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 85,
+   "top100": 67,
    "acquired": "2026-09-20",
    "photos": {
     "front": "img/cards/MHC-1158/front.jpg",
@@ -11870,7 +11870,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 53,
+   "top100": 65,
    "acquired": "2026-09-24",
    "photos": {
     "front": "img/cards/MHC-1166/front.jpg",
@@ -12176,7 +12176,7 @@
    },
    "cert": "92676204",
    "tags": [],
-   "top100": 83,
+   "top100": 21,
    "acquired": "2000-05-05",
    "photos": {
     "front": "img/cards/MHC-1183/front.jpg",
@@ -12550,7 +12550,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 11,
+   "top100": 15,
    "acquired": "2026-02-12",
    "photos": {
     "front": "img/cards/MHC-1200/front.jpg",
@@ -12762,7 +12762,7 @@
    },
    "cert": "130360026",
    "tags": [],
-   "top100": 58,
+   "top100": 89,
    "acquired": "2026-10-04",
    "photos": {
     "front": "img/cards/MHC-1238/front.jpg",
@@ -12814,7 +12814,7 @@
    },
    "cert": "161981420",
    "tags": [],
-   "top100": 81,
+   "top100": null,
    "acquired": "2026-10-03",
    "photos": {
     "front": "img/cards/MHC-1246/front.jpg",
@@ -12864,7 +12864,7 @@
    },
    "cert": "86366695",
    "tags": [],
-   "top100": 100,
+   "top100": 98,
    "acquired": "2026-10-05",
    "photos": {
     "front": "img/cards/MHC-1248/front.jpg",
@@ -12912,7 +12912,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 60,
+   "top100": 59,
    "acquired": "2026-10-01",
    "photos": {
     "front": "img/cards/MHC-1277/front.jpg",
@@ -12939,7 +12939,7 @@
    },
    "cert": "0031832820",
    "tags": [],
-   "top100": 46,
+   "top100": 23,
    "acquired": "2026-10-01",
    "photos": {
     "front": "img/cards/MHC-1278/front.jpg",
@@ -13062,7 +13062,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 96,
+   "top100": null,
    "acquired": "2026-10-10",
    "photos": {
     "front": "img/cards/MHC-1283/front.jpg",
@@ -13141,7 +13141,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 76,
+   "top100": 58,
    "acquired": "2026-10-06",
    "photos": {
     "front": "img/cards/MHC-1289/front.jpg",
@@ -13193,7 +13193,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 33,
+   "top100": 62,
    "acquired": "2026-10-12",
    "photos": {
     "front": "img/cards/MHC-1291/front.jpg",
@@ -13274,7 +13274,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 4,
+   "top100": 5,
    "acquired": "2026-10-15",
    "photos": {
     "front": "img/cards/MHC-1294/front.jpg",
@@ -13407,7 +13407,7 @@
    "tags": [
     "Starting Nine"
    ],
-   "top100": 50,
+   "top100": 35,
    "acquired": "2026-08-15",
    "photos": {
     "front": "img/cards/MHC-1301/front.jpg",
@@ -13717,7 +13717,7 @@
    },
    "cert": "154972433",
    "tags": [],
-   "top100": 59,
+   "top100": 76,
    "acquired": "2026-10-20",
    "photos": {
     "front": "img/cards/MHC-1313/front.jpg",
@@ -13842,7 +13842,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 47,
+   "top100": 60,
    "acquired": "2026-10-25",
    "photos": {
     "front": "img/cards/MHC-1318/front.jpg",
@@ -13871,7 +13871,7 @@
    },
    "cert": "169068055",
    "tags": [],
-   "top100": 82,
+   "top100": 61,
    "acquired": "2026-07-03",
    "photos": {
     "front": "img/cards/MHC-1319/front.jpg",
@@ -13894,7 +13894,7 @@
    "grade": null,
    "cert": null,
    "tags": [],
-   "top100": 94,
+   "top100": null,
    "acquired": "2026-10-30",
    "photos": {
     "front": "img/cards/MHC-1320/front.jpg",
