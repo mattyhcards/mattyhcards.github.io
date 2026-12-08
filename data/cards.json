@@ -13979,6 +13979,56 @@
    }
   },
   {
+   "id": "MHC-1339",
+   "sport": "Football",
+   "player": "Darian Mensah",
+   "team": "Miami Hurricanes",
+   "year": "2026",
+   "set": "Bowman Chrome",
+   "variation": "Orange Refractor Auto",
+   "cardNo": "BCPA-DME",
+   "printRun": 25,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-15",
+   "photos": {
+    "front": "img/cards/MHC-1339/front.jpg",
+    "frontThumb": "img/cards/MHC-1339/front-thumb.jpg",
+    "back": "img/cards/MHC-1339/back.jpg",
+    "backThumb": "img/cards/MHC-1339/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1340",
+   "sport": "Football",
+   "player": "Champ Bailey",
+   "team": "Washington Redskins",
+   "year": "2002",
+   "set": "Topps Chrome",
+   "variation": "Black Refractor",
+   "cardNo": "107",
+   "printRun": 599,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-15",
+   "photos": {
+    "front": "img/cards/MHC-1340/front.jpg",
+    "frontThumb": "img/cards/MHC-1340/front-thumb.jpg",
+    "back": "img/cards/MHC-1340/back.jpg",
+    "backThumb": "img/cards/MHC-1340/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1341",
    "sport": "Baseball",
    "player": "Shin-Soo Choo",
@@ -14051,6 +14101,31 @@
     "frontThumb": "img/cards/MHC-1344/front-thumb.jpg",
     "back": "img/cards/MHC-1344/back.jpg",
     "backThumb": "img/cards/MHC-1344/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1345",
+   "sport": "Baseball",
+   "player": "Carlos Delgado",
+   "team": "Toronto Blue Jays",
+   "year": "2001",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "THA-CD",
+   "printRun": 52,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-19",
+   "photos": {
+    "front": "img/cards/MHC-1345/front.jpg",
+    "frontThumb": "img/cards/MHC-1345/front-thumb.jpg",
+    "back": "img/cards/MHC-1345/back.jpg",
+    "backThumb": "img/cards/MHC-1345/back-thumb.jpg"
    }
   },
   {
@@ -14187,6 +14262,56 @@
    }
   },
   {
+   "id": "MHC-1353",
+   "sport": "Basketball",
+   "player": "Baron Davis",
+   "team": "Charlotte Hornets",
+   "year": "2001-02",
+   "set": "Topps Chrome",
+   "variation": "Black Refractor",
+   "cardNo": "69",
+   "printRun": 50,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-29",
+   "photos": {
+    "front": "img/cards/MHC-1353/front.jpg",
+    "frontThumb": "img/cards/MHC-1353/front-thumb.jpg",
+    "back": "img/cards/MHC-1353/back.jpg",
+    "backThumb": "img/cards/MHC-1353/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1355",
+   "sport": "Football",
+   "player": "Kyle Hamilton",
+   "team": "Baltimore Ravens",
+   "year": "2026",
+   "set": "Topps Heritage",
+   "variation": "Black Refractor",
+   "cardNo": "138",
+   "printRun": 76,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-29",
+   "photos": {
+    "front": "img/cards/MHC-1355/front.jpg",
+    "frontThumb": "img/cards/MHC-1355/front-thumb.jpg",
+    "back": "img/cards/MHC-1355/back.jpg",
+    "backThumb": "img/cards/MHC-1355/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1356",
    "sport": "Baseball",
    "player": "Jose Ramirez",
@@ -14213,6 +14338,131 @@
     "frontThumb": "img/cards/MHC-1356/front-thumb.jpg",
     "back": "img/cards/MHC-1356/back.jpg",
     "backThumb": "img/cards/MHC-1356/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1357",
+   "sport": "Baseball",
+   "player": "Geoff Jenkins",
+   "team": "Milwaukee Brewers",
+   "year": "1999",
+   "set": "Skybox Metal Universe",
+   "variation": "Precious Metal Gems",
+   "cardNo": "74",
+   "printRun": 50,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-01",
+   "photos": {
+    "front": "img/cards/MHC-1357/front.jpg",
+    "frontThumb": "img/cards/MHC-1357/front-thumb.jpg",
+    "back": "img/cards/MHC-1357/back.jpg",
+    "backThumb": "img/cards/MHC-1357/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1358",
+   "sport": "Baseball",
+   "player": "Ian Happ",
+   "team": "Chicago Cubs",
+   "year": "2017",
+   "set": "Topps Heritage High Number",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-IH",
+   "printRun": 68,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-02",
+   "photos": {
+    "front": "img/cards/MHC-1358/front.jpg",
+    "frontThumb": "img/cards/MHC-1358/front-thumb.jpg",
+    "back": "img/cards/MHC-1358/back.jpg",
+    "backThumb": "img/cards/MHC-1358/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1364",
+   "sport": "Baseball",
+   "player": "Ben Sheets",
+   "team": "Milwaukee Brewers",
+   "year": "2003",
+   "set": "Topps",
+   "variation": "Black",
+   "cardNo": "147",
+   "printRun": 52,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-26",
+   "photos": {
+    "front": "img/cards/MHC-1364/front.jpg",
+    "frontThumb": "img/cards/MHC-1364/front-thumb.jpg",
+    "back": "img/cards/MHC-1364/back.jpg",
+    "backThumb": "img/cards/MHC-1364/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1365",
+   "sport": "Baseball",
+   "player": "Yandy Diaz",
+   "team": "Cleveland Indians",
+   "year": "2017",
+   "set": "Topps Update",
+   "variation": "Black",
+   "cardNo": "US151",
+   "printRun": 66,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-26",
+   "photos": {
+    "front": "img/cards/MHC-1365/front.jpg",
+    "frontThumb": "img/cards/MHC-1365/front-thumb.jpg",
+    "back": "img/cards/MHC-1365/back.jpg",
+    "backThumb": "img/cards/MHC-1365/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1366",
+   "sport": "Other",
+   "player": "Coca-Cola Polar Bear",
+   "team": "",
+   "year": "1995",
+   "set": "Coca-Cola Super Premium",
+   "variation": "Polar Bears Insert",
+   "cardNo": "SPB-1",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-29",
+   "photos": {
+    "front": "img/cards/MHC-1366/front.jpg",
+    "frontThumb": "img/cards/MHC-1366/front-thumb.jpg",
+    "back": "img/cards/MHC-1366/back.jpg",
+    "backThumb": "img/cards/MHC-1366/back-thumb.jpg"
    }
   }
  ]
