@@ -14262,6 +14262,31 @@
    }
   },
   {
+   "id": "MHC-1352",
+   "sport": "Baseball",
+   "player": "William Contreras",
+   "team": "Atlanta Braves",
+   "year": "2021",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-WCO",
+   "printRun": 72,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-28",
+   "photos": {
+    "front": "img/cards/MHC-1352/front.jpg",
+    "frontThumb": "img/cards/MHC-1352/front-thumb.jpg",
+    "back": "img/cards/MHC-1352/back.jpg",
+    "backThumb": "img/cards/MHC-1352/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1353",
    "sport": "Basketball",
    "player": "Baron Davis",
@@ -14284,6 +14309,31 @@
     "frontThumb": "img/cards/MHC-1353/front-thumb.jpg",
     "back": "img/cards/MHC-1353/back.jpg",
     "backThumb": "img/cards/MHC-1353/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1354",
+   "sport": "Baseball",
+   "player": "Didier Fuentes",
+   "team": "Atlanta Braves",
+   "year": "2026",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-DF",
+   "printRun": 77,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-11-29",
+   "photos": {
+    "front": "img/cards/MHC-1354/front.jpg",
+    "frontThumb": "img/cards/MHC-1354/front-thumb.jpg",
+    "back": "img/cards/MHC-1354/back.jpg",
+    "backThumb": "img/cards/MHC-1354/back-thumb.jpg"
    }
   },
   {
@@ -14391,6 +14441,56 @@
    }
   },
   {
+   "id": "MHC-1360",
+   "sport": "Baseball",
+   "player": "Jake McCarthy",
+   "team": "Colorado Rockies",
+   "year": "2026",
+   "set": "Topps Update",
+   "variation": "Golden Mirror",
+   "cardNo": "US236",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-06",
+   "photos": {
+    "front": "img/cards/MHC-1360/front.jpg",
+    "frontThumb": "img/cards/MHC-1360/front-thumb.jpg",
+    "back": "img/cards/MHC-1360/back.jpg",
+    "backThumb": "img/cards/MHC-1360/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1361",
+   "sport": "Baseball",
+   "player": "Hunter Goodman",
+   "team": "Colorado Rockies",
+   "year": "2024",
+   "set": "Topps Heritage High Number",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-HG",
+   "printRun": 75,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-06",
+   "photos": {
+    "front": "img/cards/MHC-1361/front.jpg",
+    "frontThumb": "img/cards/MHC-1361/front-thumb.jpg",
+    "back": "img/cards/MHC-1361/back.jpg",
+    "backThumb": "img/cards/MHC-1361/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1364",
    "sport": "Baseball",
    "player": "Ben Sheets",
@@ -14463,6 +14563,35 @@
     "frontThumb": "img/cards/MHC-1366/front-thumb.jpg",
     "back": "img/cards/MHC-1366/back.jpg",
     "backThumb": "img/cards/MHC-1366/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1370",
+   "sport": "Football",
+   "player": "Deuce McAllister",
+   "team": "New Orleans Saints",
+   "year": "2005",
+   "set": "Topps Finest",
+   "variation": "Gold X-Fractor",
+   "cardNo": "21",
+   "printRun": 10,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": {
+    "grader": "PSA",
+    "value": "8",
+    "label": "NM-MT"
+   },
+   "cert": "132857295",
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-05",
+   "photos": {
+    "front": "img/cards/MHC-1370/front.jpg",
+    "frontThumb": "img/cards/MHC-1370/front-thumb.jpg",
+    "back": "img/cards/MHC-1370/back.jpg",
+    "backThumb": "img/cards/MHC-1370/back-thumb.jpg"
    }
   }
  ]
