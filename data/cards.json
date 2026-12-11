@@ -8598,31 +8598,6 @@
    }
   },
   {
-   "id": "MHC-0973",
-   "sport": "Baseball",
-   "player": "Sammy Sosa",
-   "team": "Chicago Cubs",
-   "year": "1997",
-   "set": "Topps Finest",
-   "variation": "Silver Embossed Refractor",
-   "cardNo": "277",
-   "printRun": null,
-   "serial": null,
-   "ssp": false,
-   "rc": false,
-   "grade": null,
-   "cert": null,
-   "tags": [],
-   "top100": null,
-   "acquired": "2026-07-08",
-   "photos": {
-    "front": "img/cards/MHC-0973/front.jpg",
-    "frontThumb": "img/cards/MHC-0973/front-thumb.jpg",
-    "back": "img/cards/MHC-0973/back.jpg",
-    "backThumb": "img/cards/MHC-0973/back-thumb.jpg"
-   }
-  },
-  {
    "id": "MHC-0974",
    "sport": "Baseball",
    "player": "Todd Helton",
