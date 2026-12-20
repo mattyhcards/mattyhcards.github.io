@@ -8646,6 +8646,31 @@
    }
   },
   {
+   "id": "MHC-0976",
+   "sport": "Baseball",
+   "player": "Cam Smith",
+   "team": "Houston Astros",
+   "year": "2025",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-CAM",
+   "printRun": 76,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-07-09",
+   "photos": {
+    "front": "img/cards/MHC-0976/front.jpg",
+    "frontThumb": "img/cards/MHC-0976/front-thumb.jpg",
+    "back": "img/cards/MHC-0976/back.jpg",
+    "backThumb": "img/cards/MHC-0976/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-0980",
    "sport": "Baseball",
    "player": "Yordan Alvarez",
@@ -14416,6 +14441,31 @@
    }
   },
   {
+   "id": "MHC-1359",
+   "sport": "Football",
+   "player": "Chuba Hubbard",
+   "team": "Carolina Panthers",
+   "year": "2021",
+   "set": "Panini Select",
+   "variation": "Premier Level Tie-Dye",
+   "cardNo": "176",
+   "printRun": 25,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-06",
+   "photos": {
+    "front": "img/cards/MHC-1359/front.jpg",
+    "frontThumb": "img/cards/MHC-1359/front-thumb.jpg",
+    "back": "img/cards/MHC-1359/back.jpg",
+    "backThumb": "img/cards/MHC-1359/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1360",
    "sport": "Baseball",
    "player": "Jake McCarthy",
@@ -14463,6 +14513,31 @@
     "frontThumb": "img/cards/MHC-1361/front-thumb.jpg",
     "back": "img/cards/MHC-1361/back.jpg",
     "backThumb": "img/cards/MHC-1361/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1363",
+   "sport": "Other",
+   "player": "Ana de Armas",
+   "team": "",
+   "year": "2025",
+   "set": "Upper Deck James Bond",
+   "variation": "No Time To Die Auto",
+   "cardNo": "FANT2-AD",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-07",
+   "photos": {
+    "front": "img/cards/MHC-1363/front.jpg",
+    "frontThumb": "img/cards/MHC-1363/front-thumb.jpg",
+    "back": "img/cards/MHC-1363/back.jpg",
+    "backThumb": "img/cards/MHC-1363/back-thumb.jpg"
    }
   },
   {
@@ -14541,6 +14616,81 @@
    }
   },
   {
+   "id": "MHC-1367",
+   "sport": "Baseball",
+   "player": "Shane McClanahan",
+   "team": "Tampa Bay Rays",
+   "year": "2021",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-SM",
+   "printRun": 72,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-08",
+   "photos": {
+    "front": "img/cards/MHC-1367/front.jpg",
+    "frontThumb": "img/cards/MHC-1367/front-thumb.jpg",
+    "back": "img/cards/MHC-1367/back.jpg",
+    "backThumb": "img/cards/MHC-1367/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1368",
+   "sport": "Baseball",
+   "player": "Luis Robert",
+   "team": "Chicago White Sox",
+   "year": "2020",
+   "set": "Topps Heritage",
+   "variation": "Red Ink Auto",
+   "cardNo": "ROA-LR",
+   "printRun": 71,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-08",
+   "photos": {
+    "front": "img/cards/MHC-1368/front.jpg",
+    "frontThumb": "img/cards/MHC-1368/front-thumb.jpg",
+    "back": "img/cards/MHC-1368/back.jpg",
+    "backThumb": "img/cards/MHC-1368/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1369",
+   "sport": "Football",
+   "player": "Ebenezer Ekuban",
+   "team": "Dallas Cowboys",
+   "year": "1999",
+   "set": "Skybox Metal Universe",
+   "variation": "Precious Metal Gems",
+   "cardNo": "221",
+   "printRun": 50,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-10",
+   "photos": {
+    "front": "img/cards/MHC-1369/front.jpg",
+    "frontThumb": "img/cards/MHC-1369/front-thumb.jpg",
+    "back": "img/cards/MHC-1369/back.jpg",
+    "backThumb": "img/cards/MHC-1369/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1370",
    "sport": "Football",
    "player": "Deuce McAllister",
@@ -14567,6 +14717,164 @@
     "frontThumb": "img/cards/MHC-1370/front-thumb.jpg",
     "back": "img/cards/MHC-1370/back.jpg",
     "backThumb": "img/cards/MHC-1370/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1371",
+   "sport": "Basketball",
+   "player": "AJ Dybantsa",
+   "team": "Washington Wizards",
+   "year": "2026-27",
+   "set": "Topps Now",
+   "variation": "",
+   "cardNo": "39",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-10-30",
+   "photos": {
+    "front": "img/cards/MHC-1371/front.jpg",
+    "frontThumb": "img/cards/MHC-1371/front-thumb.jpg",
+    "back": "img/cards/MHC-1371/back.jpg",
+    "backThumb": "img/cards/MHC-1371/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1372",
+   "sport": "Football",
+   "player": "Darian Mensah",
+   "team": "Miami Hurricanes",
+   "year": "2026",
+   "set": "Bowman Chrome Sapphire",
+   "variation": "Orange Refractor",
+   "cardNo": "BCP-89",
+   "printRun": 25,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-10",
+   "photos": {
+    "front": "img/cards/MHC-1372/front.jpg",
+    "frontThumb": "img/cards/MHC-1372/front-thumb.jpg",
+    "back": "img/cards/MHC-1372/back.jpg",
+    "backThumb": "img/cards/MHC-1372/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1373",
+   "sport": "Hockey",
+   "player": "Paul Kariya",
+   "team": "Anaheim Mighty Ducks",
+   "year": "2001-02",
+   "set": "Topps Chrome",
+   "variation": "Black Refractor",
+   "cardNo": "28",
+   "printRun": 50,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-10",
+   "photos": {
+    "front": "img/cards/MHC-1373/front.jpg",
+    "frontThumb": "img/cards/MHC-1373/front-thumb.jpg",
+    "back": "img/cards/MHC-1373/back.jpg",
+    "backThumb": "img/cards/MHC-1373/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1374",
+   "sport": "Football",
+   "player": "Lawyer Milloy",
+   "team": "New England Patriots",
+   "year": "1997",
+   "set": "Topps Finest",
+   "variation": "Embossed Refractor",
+   "cardNo": "106",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": {
+    "grader": "PSA",
+    "value": "9",
+    "label": "MINT"
+   },
+   "cert": "169932944",
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-11",
+   "photos": {
+    "front": "img/cards/MHC-1374/front.jpg",
+    "frontThumb": "img/cards/MHC-1374/front-thumb.jpg",
+    "back": "img/cards/MHC-1374/back.jpg",
+    "backThumb": "img/cards/MHC-1374/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1375",
+   "sport": "Baseball",
+   "player": "Aaron Judge",
+   "team": "New York Yankees",
+   "year": "2018",
+   "set": "Topps",
+   "variation": "SSP",
+   "cardNo": "1",
+   "printRun": null,
+   "serial": null,
+   "ssp": true,
+   "rc": false,
+   "grade": {
+    "grader": "PSA",
+    "value": "9",
+    "label": "MINT"
+   },
+   "cert": "103556892",
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-12",
+   "photos": {
+    "front": "img/cards/MHC-1375/front.jpg",
+    "frontThumb": "img/cards/MHC-1375/front-thumb.jpg",
+    "back": "img/cards/MHC-1375/back.jpg",
+    "backThumb": "img/cards/MHC-1375/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1379",
+   "sport": "Football",
+   "player": "Lance Briggs",
+   "team": "Chicago Bears",
+   "year": "2008",
+   "set": "Topps",
+   "variation": "Black",
+   "cardNo": "243",
+   "printRun": 53,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-14",
+   "photos": {
+    "front": "img/cards/MHC-1379/front.jpg",
+    "frontThumb": "img/cards/MHC-1379/front-thumb.jpg",
+    "back": "img/cards/MHC-1379/back.jpg",
+    "backThumb": "img/cards/MHC-1379/back-thumb.jpg"
    }
   }
  ]
