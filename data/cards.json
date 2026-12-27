@@ -14963,6 +14963,35 @@
    }
   },
   {
+   "id": "MHC-1381",
+   "sport": "Pokemon",
+   "player": "Slowpoke / Psyduck",
+   "team": "",
+   "year": "2019",
+   "set": "Pokemon Japanese Sun & Moon Miracle Twins",
+   "variation": "Tag Team GX",
+   "cardNo": "11",
+   "printRun": null,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": {
+    "grader": "PSA",
+    "value": "9",
+    "label": "MINT"
+   },
+   "cert": "165994300",
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-05",
+   "photos": {
+    "front": "img/cards/MHC-1381/front.jpg",
+    "frontThumb": "img/cards/MHC-1381/front-thumb.jpg",
+    "back": "img/cards/MHC-1381/back.jpg",
+    "backThumb": "img/cards/MHC-1381/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1385",
    "sport": "Baseball",
    "player": "Vladimir Guerrero",
