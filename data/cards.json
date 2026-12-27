@@ -6316,6 +6316,35 @@
    }
   },
   {
+   "id": "MHC-0820",
+   "sport": "Baseball",
+   "player": "Corbin Carroll",
+   "team": "Arizona Diamondbacks",
+   "year": "2023",
+   "set": "Topps Chrome",
+   "variation": "Gold Refractor Auto",
+   "cardNo": "RA-CCA",
+   "printRun": 50,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": {
+    "grader": "PSA",
+    "value": "10",
+    "label": "GEM MT"
+   },
+   "cert": "84219013",
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-04-10",
+   "photos": {
+    "front": "img/cards/MHC-0820/front.jpg",
+    "frontThumb": "img/cards/MHC-0820/front-thumb.jpg",
+    "back": "img/cards/MHC-0820/back.jpg",
+    "backThumb": "img/cards/MHC-0820/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-0821",
    "sport": "Baseball",
    "player": "Emerson Hancock",
@@ -12049,7 +12078,9 @@
    "acquired": "2026-09-28",
    "photos": {
     "front": "img/cards/MHC-1176/front.jpg",
-    "frontThumb": "img/cards/MHC-1176/front-thumb.jpg"
+    "frontThumb": "img/cards/MHC-1176/front-thumb.jpg",
+    "back": "img/cards/MHC-1176/back.jpg",
+    "backThumb": "img/cards/MHC-1176/back-thumb.jpg"
    }
   },
   {
@@ -12076,7 +12107,9 @@
    "acquired": "2026-09-28",
    "photos": {
     "front": "img/cards/MHC-1177/front.jpg",
-    "frontThumb": "img/cards/MHC-1177/front-thumb.jpg"
+    "frontThumb": "img/cards/MHC-1177/front-thumb.jpg",
+    "back": "img/cards/MHC-1177/back.jpg",
+    "backThumb": "img/cards/MHC-1177/back-thumb.jpg"
    }
   },
   {
@@ -12103,7 +12136,9 @@
    "acquired": "2026-09-28",
    "photos": {
     "front": "img/cards/MHC-1178/front.jpg",
-    "frontThumb": "img/cards/MHC-1178/front-thumb.jpg"
+    "frontThumb": "img/cards/MHC-1178/front-thumb.jpg",
+    "back": "img/cards/MHC-1178/back.jpg",
+    "backThumb": "img/cards/MHC-1178/back-thumb.jpg"
    }
   },
   {
@@ -14853,6 +14888,56 @@
    }
   },
   {
+   "id": "MHC-1377",
+   "sport": "Football",
+   "player": "Bucky Irving",
+   "team": "Tampa Bay Buccaneers",
+   "year": "2024",
+   "set": "Panini Select",
+   "variation": "Club Level Tie-Dye",
+   "cardNo": "239",
+   "printRun": 25,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-13",
+   "photos": {
+    "front": "img/cards/MHC-1377/front.jpg",
+    "frontThumb": "img/cards/MHC-1377/front-thumb.jpg",
+    "back": "img/cards/MHC-1377/back.jpg",
+    "backThumb": "img/cards/MHC-1377/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1378",
+   "sport": "Basketball",
+   "player": "Kevin Love",
+   "team": "Minnesota Timberwolves",
+   "year": "2008-09",
+   "set": "Topps",
+   "variation": "Black",
+   "cardNo": "200",
+   "printRun": 51,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-13",
+   "photos": {
+    "front": "img/cards/MHC-1378/front.jpg",
+    "frontThumb": "img/cards/MHC-1378/front-thumb.jpg",
+    "back": "img/cards/MHC-1378/back.jpg",
+    "backThumb": "img/cards/MHC-1378/back-thumb.jpg"
+   }
+  },
+  {
    "id": "MHC-1379",
    "sport": "Football",
    "player": "Lance Briggs",
@@ -14875,6 +14960,56 @@
     "frontThumb": "img/cards/MHC-1379/front-thumb.jpg",
     "back": "img/cards/MHC-1379/back.jpg",
     "backThumb": "img/cards/MHC-1379/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1385",
+   "sport": "Baseball",
+   "player": "Vladimir Guerrero",
+   "team": "Montreal Expos",
+   "year": "1999",
+   "set": "UD Choice",
+   "variation": "Starquest Gold",
+   "cardNo": "SQ18",
+   "printRun": 100,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-22",
+   "photos": {
+    "front": "img/cards/MHC-1385/front.jpg",
+    "frontThumb": "img/cards/MHC-1385/front-thumb.jpg",
+    "back": "img/cards/MHC-1385/back.jpg",
+    "backThumb": "img/cards/MHC-1385/back-thumb.jpg"
+   }
+  },
+  {
+   "id": "MHC-1387",
+   "sport": "Basketball",
+   "player": "Kevin Love",
+   "team": "Minnesota Timberwolves",
+   "year": "2008-09",
+   "set": "Topps",
+   "variation": "Gold",
+   "cardNo": "200",
+   "printRun": 2008,
+   "serial": null,
+   "ssp": false,
+   "rc": false,
+   "grade": null,
+   "cert": null,
+   "tags": [],
+   "top100": null,
+   "acquired": "2026-12-13",
+   "photos": {
+    "front": "img/cards/MHC-1387/front.jpg",
+    "frontThumb": "img/cards/MHC-1387/front-thumb.jpg",
+    "back": "img/cards/MHC-1387/back.jpg",
+    "backThumb": "img/cards/MHC-1387/back-thumb.jpg"
    }
   }
  ]
